@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mesailerim – Fazla mesai takibi</title>
+  <meta name="description" content="Mesailerim ile fazla mesai saatlerini kaydet, aylık özetini ve mesai ücretini kolayca gör.">
+  <link rel="icon" href="assets/mesailerim-icon.png">
+  <style>
+    :root { --navy: #0B1530; --navy-2: #14214A; --amber: #F5B83D; --text: #E9EDF7; --muted: #9AA6C4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: radial-gradient(circle at 50% 0%, var(--navy-2), var(--navy) 70%); color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 32px 20px; text-align: center; }
+    main { max-width: 560px; }
+    img.icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 12px 40px rgba(0,0,0,.4); }
+    h1 { font-size: 2.4rem; margin: 20px 0 8px; letter-spacing: -.02em; }
+    .tagline { color: var(--amber); font-weight: 600; margin: 0 0 20px; }
+    p { color: var(--muted); line-height: 1.6; }
+    ul { list-style: none; padding: 0; margin: 24px 0; text-align: left; display: inline-block; }
+    li { padding: 6px 0 6px 28px; position: relative; }
+    li::before { content: ""; position: absolute; left: 6px; top: 14px; width: 9px; height: 9px; border-radius: 50%; background: var(--amber); }
+    a.button { display: inline-block; margin-top: 12px; padding: 14px 28px; border-radius: 14px; background: var(--amber);
+      color: var(--navy); font-weight: 700; text-decoration: none; }
+    a.button:hover { filter: brightness(1.05); }
+    footer { margin-top: 48px; font-size: .85rem; color: var(--muted); }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="assets/mesailerim-icon.png" alt="Mesailerim simgesi">
+    <h1>Mesailerim</h1>
+    <p class="tagline">Fazla mesaini kaydet, hakkını bil.</p>
+    <p>Mesailerim, fazla mesai saatlerini birkaç dokunuşla kaydetmeni ve ay sonunda ne kadar çalıştığını, ne kadar mesai ücreti hak ettiğini görmeni sağlayan sade bir uygulamadır.</p>
+    <ul>
+      <li>Takvim üzerinden hızlı mesai kaydı</li>
+      <li>Aylık özet ve mesai ücreti hesabı</li>
+      <li>Günlük mesai hatırlatması</li>
+      <li>Verilerin yalnızca senin cihazında</li>
+    </ul>
+    <div>
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.basatasoft.mesaidefterim">Google Play'den indir</a>
+    </div>
+  </main>
+  <footer>© 2026 BasataSoft · <a href="privacy.html">Gizlilik Politikası</a></footer>
+</body>
+</html>
